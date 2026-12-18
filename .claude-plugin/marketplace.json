@@ -1,0 +1,16 @@
+{
+  "name": "lightweight",
+  "owner": {
+    "name": "LIGHTWEIGHT LLC",
+    "url": "https://www.lightweightapp.com/"
+  },
+  "description": "Lightweight! Coach for Claude: personal strength-training coaching with your Lightweight! account.",
+  "plugins": [
+    {
+      "name": "lightweight-coach",
+      "source": "./plugins/lightweight-coach",
+      "description": "Personalized training coaching using Lightweight! programs, real analysis and training records.",
+      "category": "health"
+    }
+  ]
+}

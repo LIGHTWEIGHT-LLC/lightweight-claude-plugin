@@ -1,0 +1,24 @@
+{
+  "name": "lightweight-coach",
+  "displayName": "Lightweight! Coach",
+  "version": "0.3.3",
+  "description": "Personalized training coaching using Lightweight! programs, real analysis and training records.",
+  "author": {
+    "name": "LIGHTWEIGHT LLC",
+    "email": "team@lightweightapp.com",
+    "url": "https://www.lightweightapp.com/"
+  },
+  "homepage": "https://www.lightweightapp.com/",
+  "repository": "https://github.com/LIGHTWEIGHT-LLC/lightweight-claude-plugin",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/LIGHTWEIGHT-LLC/lightweight-claude-plugin/blob/main/plugins/lightweight-coach/README.md",
+  "keywords": [
+    "fitness",
+    "training",
+    "Lightweight"
+  ],
+  "supportUrl": "https://www.lightweightapp.com/company/contact",
+  "privacyPolicyUrl": "https://www.lightweightapp.com/company/privacy",
+  "termsOfServiceUrl": "https://www.lightweightapp.com/company/terms"
+}

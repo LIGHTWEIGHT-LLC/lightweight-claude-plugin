@@ -1,0 +1,15 @@
+{
+  "play": "Play video",
+  "close": "Close",
+  "openVideo": "Open video",
+  "previewUnavailable": "Preview unavailable",
+  "videoUnavailable": "Video unavailable",
+  "videoError": "We couldn't load this video. Try again.",
+  "sets": "sets",
+  "reps": "reps",
+  "rir": "RiR",
+  "seconds": "sec",
+  "rest": "rest",
+  "note": "Note",
+  "superset": "Superset"
+}
